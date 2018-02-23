@@ -4,4 +4,4 @@
 * Saksham Bansal - Current Matches Layout and API integration 
 * Amritpal Singh - Battlefield UI and Bugs
 
-These team roles are temporary and can change at any time during the production of the App, as we get more and more closer to the final release of the app, certain views and ideas for the app by a teammate may result in that member handling a different portion than the one mentioned.
+These team roles are mostly final but can change at any time during the production of the App. As we get more and more closer to the final release of the app, certain views and ideas for the app by a teammate may result in that member handling a different portion than the one mentioned.
