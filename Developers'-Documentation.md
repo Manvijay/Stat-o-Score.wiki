@@ -67,3 +67,5 @@ After working on the issue
 Create a pull request from your branch to develop, when creating a pull request, please name it according to the issue number. Also, along with the issue number, provide a clear title and description of your contributions
 
 Add a reviewer: You can add any of the members of our team to reviewer your code.
+
+Note: For more about how to setup Android Studio for working on Stats-o-Score you can go through our ReadMe file in <Code> section of this repository.
