@@ -40,7 +40,21 @@ app -> java -> com.example.manvijay.sports_app
 
 activity_main.xml file have a connected back-end java file named as MainActivity.java and activity_home_page.xml is connected to home_page.java and this is the pattern of the nomenclature of all other files of this project.
 
+MainActivity.java is just for showing our app logo. The very first screen you see after the logo is Home_Page.java .
+
 Most of the .xml and .java are labeled appropriately according to their respective functions.
+
+### All the graphics/images are present in the following directory:
+
+app -> res -> drawable
+
+### The menu for Bottom Navigation Bar is present in the following directory:
+
+app -> res -> menu 
+
+### The data set of player statistics is present in a .csv file in the following directory:
+
+app -> res -> menu -> raw 
 
 # Contributing to our Project
 
