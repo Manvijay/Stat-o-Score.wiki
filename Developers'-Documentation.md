@@ -19,7 +19,7 @@ https://github.com/Manvijay/stats-o-score
 
 3. Click the 'Stats-o-Score' package/file with Android Studio icon on it.
 
-Note: For more about how to setup Android Studio for working on Stats-o-Score you can go through our ReadMe file in <Code> section of this repository.
+Note: For more about how to setup Android Studio for working on Stats-o-Score you can go through our ReadMe file in <>Code section of this repository.
 Note: Android Studio will automatically install all necessary Gradle to run the project.
 
 # Code Structure
