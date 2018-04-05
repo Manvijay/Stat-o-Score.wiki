@@ -1,6 +1,6 @@
 * **Deepak** - Database Handling and Battlefield Functionality (Reviews Vishal's Code)
-* **Manvijay Lather** - Main Layout Manager, XML code reviewer and Logo Designer
-* **Vishal Saharan** - Current Matches Functionality (Reviews All Others' Code)
+* **Manvijay Lather** - Main Layout Manager, XML code reviewer, and Logo Designer
+* **Vishal Saharan** - Current Matches Functionality and API Integration (Reviews All Others' Code)
 * **Saksham Bansal** - Current Matches Layout and Rankings API integration 
 * **Amritpal Singh** - Battlefield UI and Bugs
 
